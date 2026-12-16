@@ -94,7 +94,7 @@
 
     "bootstrap": ["bootstrap@5.3.9", "", { "peerDependencies": { "@popperjs/core": "^2.11.8" } }, "sha512-20cU0rcfw8WdxtVbmfU+xT2EjvVTw9Ror/h1Qvd7DXCujRg8OO9mdBCsmTHdJFf3BuadmBNJtgIuUXsBqSkk/w=="],
 
-    "bootstrap-show-modal": ["bootstrap-show-modal@6.1.1", "", {}, "sha512-2nS2W2Be34dYaXsBlQBIgIBYKDx/7Hs9lkshteWNyu6lPCFK0021hLMIWXeohYVSDreWltVBaMdturtWCfF2cQ=="],
+    "bootstrap-show-modal": ["bootstrap-show-modal@6.1.2", "", {}, "sha512-3aeQ9eh1X832cbpZdV0lneBiwjj0JEMBugLGD68iZ/9JT5AVDAzDYVz8Dax9RLt7q/YVZc04DzSBv47HJjz3eg=="],
 
     "bun-types": ["bun-types@1.4.5", "", { "dependencies": { "@types/node": "*", "undici-types": "*" } }, "sha512-ECHn+9dhL3wv0G6u0+7dQvrnaimXiRDxxerYBmhTaLyJEEuvTPWk2Fye3XIf5Y++JIIiHKfQw4Z7V5D8KuiXbg=="],
 
